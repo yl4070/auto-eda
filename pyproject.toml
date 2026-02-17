@@ -1,5 +1,5 @@
 [project]
-name = "auto-eda"
+name = "autoeda"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -10,11 +10,14 @@ requires-python = ">=3.13"
 dependencies = [
     "click>=8.3.1",
     "langchain>=1.2.10",
+    "langchain-mistralai>=1.1.1",
     "plotnine>=0.15.3",
 ]
 
 [project.scripts]
 auto-eda = "auto_eda:main"
+eda = "autoeda.entry:autoeda"
+
 
 [build-system]
 requires = ["uv_build>=0.10.2,<0.11.0"]

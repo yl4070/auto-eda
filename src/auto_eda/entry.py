@@ -1,5 +1,0 @@
-
-
-def autoeda():
-
-    return "hello"
