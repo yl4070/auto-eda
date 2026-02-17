@@ -11,7 +11,10 @@ dependencies = [
     "click>=8.3.1",
     "langchain>=1.2.10",
     "langchain-mistralai>=1.1.1",
+    "pathlib>=1.0.1",
     "plotnine>=0.15.3",
+    "polars>=1.38.1",
+    "uniplot>=0.21.5",
 ]
 
 [project.scripts]
